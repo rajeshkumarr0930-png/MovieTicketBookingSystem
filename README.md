@@ -1,47 +1,47 @@
-# 🎬 Movie Ticket Booking System using 2D Array and HashMap
+# Movie Ticket Booking System using 2D Array and HashMap
 
-A simple console-based Java **Movie Ticket Booking System** developed using **Object-Oriented Programming (OOP)** concepts. This project demonstrates theater seat management using a **2D Array** and customer booking management using a **HashMap**. It is designed as a **Low-Level Design (LLD)** project to showcase clean coding practices, data structures, and modular programming.
+A simple console-based Java Movie Ticket Booking System that demonstrates theater seat management using a **2D Array** and efficient booking management using a **HashMap**. The project is designed as a **Low-Level Design (LLD)** implementation showcasing Object-Oriented Programming (OOP) concepts such as classes, objects, encapsulation, abstraction, and modular programming.
 
 ---
 
-# 📖 Overview
+## Overview
 
 The application allows users to:
 
 - Display Theater Seats
 - Book Movie Tickets
-- Cancel Bookings
-- Search Customer Booking
+- Cancel Ticket Bookings
+- Search Customer Bookings
 - View All Bookings
 - Prevent Double Booking
 - Exit the Application
 
 The system uses two important data structures:
 
-- **2D Array** – Represents the theater seating layout.
-- **HashMap** – Stores customer booking details for fast searching.
+- **2D Array** – Represents the theater seating arrangement.
+- **HashMap** – Stores customer booking information for fast searching.
 
 ---
 
-# ❓ Problem Statement
+## Problem Statement
 
-Develop a console-based Movie Ticket Booking System that models a theater seating arrangement using a **2D Array** and efficiently manages customer bookings using a **HashMap** while following **Object-Oriented Programming (OOP)** principles.
+Develop a console-based Movie Ticket Booking System that models theater seating using a **2D Array** and efficiently manages customer bookings using a **HashMap** while following Object-Oriented Programming principles.
 
 ---
 
-# 🎯 Objectives
+## Objectives
 
 - Develop a movie ticket booking application in Java.
 - Represent theater seats using a 2D Array.
-- Store booking details using HashMap.
+- Store booking information using HashMap.
 - Implement seat booking and cancellation.
 - Prevent double booking.
-- Apply OOP concepts.
+- Apply Object-Oriented Programming concepts.
 - Build a menu-driven console application.
 
 ---
 
-# ✨ Features
+## Features
 
 - Display Theater Seats
 - Book Ticket
@@ -56,25 +56,27 @@ Develop a console-based Movie Ticket Booking System that models a theater seatin
 
 ---
 
-# 🛠 Technologies Used
+## Technologies Used
 
-- **Language:** Java
-- **IDE:** Visual Studio Code
-- **Data Structures:** 2D Array, HashMap
-- **Version Control:** Git
-- **Repository:** GitHub
+| Technology | Description |
+|------------|-------------|
+| Language | Java |
+| IDE | Visual Studio Code |
+| Data Structures | 2D Array, HashMap |
+| Version Control | Git |
+| Repository | GitHub |
 
 ---
 
-# 📚 Data Structures Used
+## Data Structures Used
 
-## 1. 2D Array
+### 2D Array
 
 The theater seating arrangement is represented using a **2D Array**.
 
 Each element represents one seat.
 
-### Example
+Example:
 
 ```text
       1 2 3 4 5
@@ -86,37 +88,37 @@ D     A A A A A
 E     A A A A A
 ```
 
-Where:
+Where
 
 - **A** = Available Seat
 - **B** = Booked Seat
 
-### Purpose
+The 2D Array is used for:
 
-- Display seats
-- Book seats
-- Cancel seats
-- Check seat availability
+- Displaying seats
+- Booking seats
+- Cancelling seats
+- Checking seat availability
 
 ---
 
-## 2. HashMap
+### HashMap
 
-Booking details are stored using **HashMap**.
+Booking information is stored using a **HashMap**.
 
 - **Key:** Customer Name
 - **Value:** Booking Object
 
-### Advantages
+Advantages:
 
-- Fast searching
-- Fast insertion
-- Fast deletion
-- Average Time Complexity: **O(1)**
+- Fast Searching
+- Fast Insertion
+- Fast Deletion
+- Average Search Complexity: **O(1)**
 
 ---
 
-# 📁 Project Structure
+## Project Structure
 
 ```text
 MovieTicketBookingSystem
@@ -140,7 +142,7 @@ MovieTicketBookingSystem
 
 ---
 
-# 🔄 Flow Diagram
+## Flow Diagram
 
 ```text
 Start
@@ -165,78 +167,89 @@ Cancel Ticket  Search Booking
 
 ---
 
-# 🏗 Classes Used
+## Classes Used
 
-## Main.java
+The project contains four Java classes.
 
-Responsibilities:
+### Main.java
+
+**Responsibilities**
 
 - Displays the menu
-- Accepts user input
-- Creates objects
-- Controls program execution
+- Reads user input
+- Controls application execution
+- Creates Theater and BookingManager objects
+- Calls appropriate methods based on user choice
 
 ---
 
-## Theater.java
+### Theater.java
 
-Responsibilities:
+**Responsibilities**
 
-- Initialize theater seats
-- Display seating layout
-- Book seats
-- Cancel seats
-- Validate seat availability
+- Initializes theater seating
+- Displays seat layout
+- Books seats
+- Cancels seats
+- Checks seat availability
+
+**Data Structure Used**
+
+- 2D Array
 
 ---
 
-## Booking.java
+### Booking.java
 
-Stores booking information.
+**Purpose**
 
-Attributes:
+Stores booking details.
+
+**Attributes**
 
 - Customer Name
 - Seat Number
 
 ---
 
-## BookingManager.java
+### BookingManager.java
 
-Responsible for booking management.
+**Responsibilities**
 
-Methods:
+- Add Booking
+- Remove Booking
+- Search Booking
+- Display All Bookings
+- Check Existing Booking
 
-- addBooking()
-- removeBooking()
-- getBooking()
-- displayBookings()
-- containsCustomer()
+**Data Structure Used**
+
+- HashMap
 
 ---
 
-# ⚙ Algorithm
+## Algorithm
 
 1. Start the application.
 2. Create Theater object.
 3. Create BookingManager object.
 4. Initialize theater seats.
-5. Display menu.
-6. Read user choice.
-7. Display seats.
-8. Book ticket.
-9. Cancel booking.
-10. Search booking.
-11. Display all bookings.
+5. Display the menu.
+6. Read the user's choice.
+7. Display seats if selected.
+8. Book ticket if selected.
+9. Cancel booking if selected.
+10. Search booking if selected.
+11. Display all bookings if selected.
 12. Repeat until Exit.
 
 ---
 
-# 💻 Sample Output
+## Sample Output
 
 ```text
 =========================================
-      MOVIE TICKET BOOKING SYSTEM
+MOVIE TICKET BOOKING SYSTEM
 =========================================
 
 1. Display Seats
@@ -257,7 +270,7 @@ Enter Column (1-5): 3
 Ticket Booked Successfully.
 ```
 
-### Seat Layout
+Seat Layout
 
 ```text
       1 2 3 4 5
@@ -271,21 +284,21 @@ E     A A A A A
 
 ---
 
-# 📌 OOP Concepts Used
+## OOP Concepts Used
 
 - Classes and Objects
 - Encapsulation
-- Constructors
-- Method Calling
 - Abstraction
+- Constructors
 - Modularity
+- Method Calling
 
 ---
 
-# ⏱ Time Complexity
+## Time Complexity
 
-| Operation | Complexity |
-|-----------|------------|
+| Operation | Time Complexity |
+|-----------|-----------------|
 | Display Seats | O(R × C) |
 | Book Seat | O(1) |
 | Cancel Seat | O(1) |
@@ -295,18 +308,18 @@ E     A A A A A
 
 ---
 
-# 📚 Learning Outcomes
+## Learning Outcomes
 
 - Understanding of 2D Arrays
 - Practical implementation of HashMap
 - Java Object-Oriented Programming
 - Low-Level Design (LLD)
 - Menu-Driven Application Development
-- Git & GitHub Version Control
+- Git and GitHub Version Control
 
 ---
 
-# 🚀 Future Enhancements
+## Future Enhancements
 
 - Multiple Movies
 - Multiple Screens
@@ -320,20 +333,20 @@ E     A A A A A
 
 ---
 
-# 👨‍💻 Author
+## Author
 
 **Rajesh Kumar R**
 
-**Department:** Electrical and Electronics Engineering
+Electrical and Electronics Engineering
 
-**GitHub:** https://github.com/rajeshkumarr0930-png
+GitHub: **https://github.com/rajeshkumarr0930-png**
 
 ---
 
-# 📄 License
+## License
 
 This project is developed for educational and learning purposes.
 
 ---
 
-⭐ **If you found this project useful, consider giving it a Star on GitHub!**
+If you found this project useful, consider giving it a Star on GitHub.
