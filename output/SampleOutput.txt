@@ -1,0 +1,20 @@
+=========================================
+MOVIE TICKET BOOKING SYSTEM
+=========================================
+
+1. Display Seats
+2. Book Ticket
+3. Cancel Ticket
+4. View All Bookings
+5. Search Booking
+6. Exit
+
+Enter your choice : 2
+
+Enter Customer Name : Rajesh
+
+Enter Row : B
+
+Enter Column : 3
+
+Ticket Booked Successfully.
